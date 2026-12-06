@@ -12,7 +12,7 @@
     "express": "^4.22.1",
     "helmet": "^7.1.0",
     "multer": "^2.3.0",
-    "terser": "^5.34.1"
+    "terser": "^5.51.3"
   },
   "devDependencies": {
     "nodemon": "^3.1.14"
